@@ -1,6 +1,6 @@
 /* FTA Checklist app: works offline after the first visit.
    To push an update to everyone, change VERSION below and upload this file again. */
-const VERSION = "fta-checklist-app-v3";
+const VERSION = "fta-checklist-app-v4";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
               "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon.png"];
 
